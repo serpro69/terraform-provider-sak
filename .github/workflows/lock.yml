@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '43 20 * * *'
 
+# The repository's default GITHUB_TOKEN is read-only; locking needs write access.
+permissions:
+  issues: write
+  pull-requests: write
+
 jobs:
   lock:
     runs-on: ubuntu-latest
