@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# Copyright serpro69 2025, 2026
+# SPDX-License-Identifier: MIT
+
 
 # Go resolves knowledge credentials; vault credentials stay environment-only.
 set -uo pipefail

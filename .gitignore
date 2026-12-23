@@ -1,3 +1,28 @@
+# ignore all hidden
+.*
+# except
+!.gitattributes
+!.gitignore
+!.gitmodules
+!.github
+!.github/**
+!.yamlfmt.yaml
+!.yamllint.yml
+!.mcp.json
+!.capy.toml
+!.arc.yml
+!.gitleaks.toml
+
+# Logs
+logs
+*.log*
+
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
 *.dll
 *.exe
 .DS_Store
@@ -31,12 +56,13 @@ website/vendor
 !command/test-fixtures/**/*.tfstate
 !command/test-fixtures/**/.terraform/
 
-# Keep windows files with windows line endings
-*.winfile eol=crlf
-
 # binaries
 terraform-provider-sak
 
 # AI tools
 .capy/**
 !.capy/AGENTS.md
+
+!.claude
+!.codex
+.claude/worktrees
