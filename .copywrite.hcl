@@ -20,5 +20,8 @@ project {
 
     # GoReleaser tooling configuration
     ".goreleaser.yml",
+
+    # HashiCorp scaffolding, keeps its original MPL-2.0 attribution
+    "tools/tools.go",
   ]
 }
