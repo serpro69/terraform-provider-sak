@@ -36,3 +36,7 @@ website/vendor
 
 # binaries
 terraform-provider-sak
+
+# AI tools
+.capy/**
+!.capy/AGENTS.md

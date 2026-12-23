@@ -1,0 +1,4 @@
+[mcp_servers.capy]
+command = "capy"
+args = ["codex-launch","capy-codex-launch-v2","a905c82eb8f69cacb16276c3c3e344f5","serve",""]
+env_vars = ["CAPY_DB_KEY", "CAPY_VAULT_KEY"]
